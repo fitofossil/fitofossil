@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Vítor%20Borges&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Systems%20Analyst%20%26%20Developer&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Vítor%20Borges&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Systems%20Analyst%20and%20Developer&descAlignY=55&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Back-end+Developer;Node.js+%7C+Express+%7C+MongoDB;PHP+%7C+Python+%7C+SQL;Currently+learning+Ruby+%F0%9F%92%8E" alt="Typing SVG" />
@@ -73,8 +73,6 @@ I'm a **Systems Analysis and Development** graduate from Brazil, currently servi
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fitofossil&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
 <img src="https://streak-stats.demolab.com?user=fitofossil&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fitofossil&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
